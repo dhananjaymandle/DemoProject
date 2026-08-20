@@ -14,7 +14,6 @@ Feature: To test location API tests
     Examples:
     |name      |address |
     |Pradip    |Perane  |
-#    |Manoj     |Rajuri  |
 
 
   @DeleteLocation
