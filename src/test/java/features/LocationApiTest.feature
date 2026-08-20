@@ -1,4 +1,4 @@
-Feature: To test location API tests
+Feature: To test location APIs tests
 
   @AddLocation
   Scenario Outline: To test location API workflow
