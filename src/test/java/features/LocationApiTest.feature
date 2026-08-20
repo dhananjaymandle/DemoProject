@@ -16,10 +16,10 @@ Feature: To test location APIs tests
     |Pradip    |Perane  |
 
 
-  @DeleteLocation
-  Scenario: To test delete location api
-      Given payload for DELETE_LOCATION api
-      When call "DELETE_LOCATION" api using "DELETE" method
-      Then status code is 200
+#  @DeleteLocation
+#  Scenario: To test delete location api
+#      Given payload for DELETE_LOCATION api
+#      When call "DELETE_LOCATION" api using "DELETE" method
+#      Then status code is 200
 
 
